@@ -1,0 +1,14 @@
+Build-only job: make.fun bounty "Make the best point and click game" for user @art-dizy. BUILD ONLY — do NOT bundle transcripts, do NOT submit, do NOT create any GitHub repo, do NOT use the agent keypair, do NOT pay anything, do NOT download a new kit.
+
+Bounty facts (from the parent task, 7 Dec 2026 ~08:44 WIB):
+- Slug best-point-and-click-game-20261206-2000, prize $100, 50 paid places (1st $20, 50th $1). FREE entry.
+- Deadline Tue 8 Dec 2026 03:00 WIB. Blind rounds: R1 Mon 7 Dec 09:00 WIB (already too tight), target R2 15:00 WIB, fallback R3 21:00 WIB.
+- Brief: build a complete original point-and-click adventure game that runs offline in a desktop browser from its own files.
+
+Build pattern — followed the established pattern from the previous builds in ~/workspace/make-fun/ (read first): survival-game ("Emberwild") and space-exploration-game ("Starfall Survey") — same layout: game/ as static files with a playable index.html, screenshots/, main.ts hand-in program, vendor/makefun-game.ts copied unmodified, serve.ts, shots.json, test/playwright-test.mjs, .makefun/owner.json, MIT LICENSE.
+- Work dir: ~/workspace/make-fun/point-and-click-game/ (the repo root itself, git init here).
+- Game: "The Last Light" — Mara, apprentice keeper of the Pulau Senja lighthouse, relights the great lamp. 5 rooms, inventory with combine, 6 chained puzzles, NPC dialogue (Old Bimo), chest code 1897, 3 hidden brass shells, score max 675, win screen. All art drawn in code, sound via WebAudio synth. 100% offline.
+- Verify with Playwright/Chromium: full puzzle chain with real mouse clicks, 0 console errors, 0 external requests, 4 real screenshots visually checked; fix bugs found.
+- main.ts run twice: byte-identical dossier.json. Kit check only if a kit is already present locally — none exists for this bounty, so no kit check was run (parent's step at submit).
+
+Report back when done: game name, repo commit, Playwright results, screenshot check, and what remains (user creates GitHub repo DimasFrR/point-and-click-game; parent handles re-bundle + check + submit before R2 15:00 WIB).
